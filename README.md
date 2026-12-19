@@ -17,4 +17,4 @@ Industrial Engineer (M.Eng.) and Junior Data Scientist from Paraguay. I use Pyth
 
 Python (pandas, NumPy, scikit-learn, Jupyter) · SQL (IBM Db2, BigQuery) · Apache Airflow · Docker · Tableau · Power BI · Git
 
-[LinkedIn](https://www.linkedin.com/in/icaceresc) · [Website](https://icacerescai.github.io) · [X](https://x.com/icaceresc)
+[LinkedIn](https://www.linkedin.com/in/icaceresc) · [Website](https://icacerescai.github.io) · [X](https://x.com/icacerescai)
