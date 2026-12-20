@@ -1,8 +1,18 @@
 # Isaias Cáceres
 
+Shelfworn turns your music files into a collection of CDs you can browse and play. Your files stay on your PC. [Try the demo in your browser](https://shelfworn.dev/).
+
 I'm Isa, from Paraguay. Industrial Engineer (M.Eng.) and Junior Data Scientist: Python, SQL and demand forecasting. In my free time I burn my own CDs, draw on them by hand, and make open source software around music.
 
 ## Software
+
+### [Shelfworn](https://shelfworn.dev/)
+
+Your music files, back in their cases. Free, for Windows.
+
+[Try it in the browser](https://shelfworn.dev/) · [Download for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Setup.exe) · [Code and help](https://github.com/icacerescai/shelfworn) · [Report a problem](https://github.com/icacerescai/shelfworn/issues)
+
+<a href="https://shelfworn.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-dark.svg"><img src="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-light.svg" width="100%" alt="Shelfworn. Five music files turn, one after another, into five CDs in their cases."></picture></a>
 
 ### [Handburned](https://github.com/icacerescai/handburned)
 
@@ -10,15 +20,15 @@ Choose a folder of music, press Burn, and get a CD. Free, for Windows.
 
 <a href="https://github.com/icacerescai/handburned"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icacerescai/handburned/main/docs/readme/3-burn-en-dark.svg"><img src="https://raw.githubusercontent.com/icacerescai/handburned/main/docs/readme/3-burn-en-light.svg" width="100%" alt="A disc burning from the centre out, one ring for each song"></picture></a>
 
-### [B-Side](https://github.com/icacerescai/b-side)
+### Orca plugins
 
-Your own music collection in the sidebar of [Orca](https://github.com/stablyai/orca), with CD, vinyl and cassette skins.
+- **[Walkie Talkie for Orca](https://github.com/icacerescai/orca-walkie-talkie)**: talk to your Orca bots and hear them answer, with a gamepad if you like.
+- **[B-Side](https://github.com/icacerescai/b-side)**: your own music collection in the sidebar of [Orca](https://github.com/stablyai/orca), with CD, vinyl and cassette skins.
 
 <a href="https://github.com/icacerescai/b-side"><img src="https://raw.githubusercontent.com/icacerescai/b-side/HEAD/docs/hero.webp" width="100%" alt="B-Side in the sidebar of Orca, playing a song with its lyrics"></a>
 
 ### More
 
-- **[Walkie Talkie for Orca](https://github.com/icacerescai/orca-walkie-talkie)**: talk to your Orca bots and hear them answer, with a gamepad if you like.
 - **[Pixtuoid for Orca](https://github.com/icacerescai/pixtuoid-orca-windows)**: Ivan Wang's floating pixel office, in Orca on Windows.
 - **[ASCII Galaxy](https://github.com/icacerescai/ascii-galaxy)**: a wallpaper of a galaxy drawn with characters, which moves with the music.
 
@@ -33,6 +43,6 @@ Python (pandas, NumPy, scikit-learn) · SQL (IBM Db2, BigQuery) · Airflow · Do
 
 ## Support
 
-Everything here is free. If you like it, [your support](https://github.com/sponsors/icacerescai) helps me keep improving it.
+Everything here is free. If you would like to [support my work](https://github.com/sponsors/icacerescai), thank you.
 
 [Website](https://icacerescai.github.io) · [LinkedIn](https://www.linkedin.com/in/icaceresc) · [X](https://x.com/icacerescai)
