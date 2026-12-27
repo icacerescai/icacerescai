@@ -1,6 +1,6 @@
 # Isaias Cáceres
 
-Shelfworn turns your music files into a collection of CDs you can browse and play. Your files stay on your PC. [Try the demo in your browser](https://shelfworn.dev/).
+Shelfworn puts your whole collection in one place: your music, comics and books on a 3D shelf, on Windows and Android. Your files are never uploaded. [See it in your browser](https://shelfworn.dev/).
 
 I'm Isa, from Paraguay. Industrial Engineer (M.Eng.) and Junior Data Scientist: Python, SQL and demand forecasting. In my free time I burn my own CDs, draw on them by hand, and make open source software around music.
 
@@ -8,9 +8,9 @@ I'm Isa, from Paraguay. Industrial Engineer (M.Eng.) and Junior Data Scientist: 
 
 ### [Shelfworn](https://shelfworn.dev/)
 
-Your music files, back in their cases. Free, for Windows.
+Your whole collection, back on the shelf. Music, comics and books. Free, for Windows and Android.
 
-[Try it in the browser](https://shelfworn.dev/) · [Download for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Setup.exe) · [Code and help](https://github.com/icacerescai/shelfworn) · [Report a problem](https://github.com/icacerescai/shelfworn/issues)
+[See it in the browser](https://shelfworn.dev/) · [Download for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Setup.exe) · [Download for Android](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Android.apk) · [Code and help](https://github.com/icacerescai/shelfworn) · [Report a problem](https://github.com/icacerescai/shelfworn/issues)
 
 <a href="https://shelfworn.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-dark.svg"><img src="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-light.svg" width="100%" alt="Shelfworn. Five music files turn, one after another, into five CDs in their cases."></picture></a>
 
