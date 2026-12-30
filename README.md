@@ -1,6 +1,6 @@
 # Isaias Cáceres
 
-Shelfworn puts your whole collection in one place: your music, comics and books on a 3D shelf, on Windows and Android. Your files are never uploaded. [See it in your browser](https://shelfworn.dev/).
+Shelfworn puts your whole collection in one place: your music, comics and books on a 3D shelf, on Windows and Android. [See it in your browser](https://shelfworn.dev/).
 
 I'm Isa, from Paraguay. Industrial Engineer (M.Eng.) and Junior Data Scientist: Python, SQL and demand forecasting. In my free time I burn my own CDs, draw on them by hand, and make open source software around music.
 
@@ -10,9 +10,9 @@ I'm Isa, from Paraguay. Industrial Engineer (M.Eng.) and Junior Data Scientist: 
 
 Your whole collection, back on the shelf. Music, comics and books. Free, for Windows and Android.
 
-[See it in the browser](https://shelfworn.dev/) · [Download for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Setup.exe) · [Download for Android](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Android.apk) · [Code and help](https://github.com/icacerescai/shelfworn) · [Report a problem](https://github.com/icacerescai/shelfworn/issues)
+[See it in the browser](https://shelfworn.dev/) · [Join the Discord](https://shelfworn.dev/discord) · [Download for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Setup.exe) · [Portable for Windows](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Portable.exe) · [Download for Android](https://github.com/icacerescai/shelfworn/releases/latest/download/Shelfworn-Android.apk) · [Code and help](https://github.com/icacerescai/shelfworn) · [Report a problem](https://github.com/icacerescai/shelfworn/issues)
 
-<a href="https://shelfworn.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-dark.svg"><img src="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-light.svg" width="100%" alt="Shelfworn. Five music files turn, one after another, into five CDs in their cases."></picture></a>
+<a href="https://shelfworn.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-dark.svg"><img src="https://raw.githubusercontent.com/icacerescai/shelfworn/main/docs/readme/0-shelfworn-light.svg" width="100%" alt="Shelfworn, a 3D shelf for your music, comics, manga and books. Five files turn, one after another, into CDs, a comic and a manga."></picture></a>
 
 ### [Handburned](https://github.com/icacerescai/handburned)
 
@@ -43,6 +43,6 @@ Python (pandas, NumPy, scikit-learn) · SQL (IBM Db2, BigQuery) · Airflow · Do
 
 ## Support
 
-Everything here is free. If you would like to [support my work](https://github.com/sponsors/icacerescai), thank you.
+If you would like to [support my work](https://github.com/sponsors/icacerescai), thank you.
 
 [Website](https://icacerescai.github.io) · [LinkedIn](https://www.linkedin.com/in/icaceresc) · [X](https://x.com/icacerescai)
